@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-22T03:35:41Z",
+  "title": "Design System: Lộc Xuân",
+  "extensions": {
+    "motion": [
+      {
+        "name": "paper-arrival",
+        "value": "0.85s cubic-bezier(.16,1,.3,1)",
+        "purpose": "Ảnh giấy gói hiện rõ ngay và ổn định nhẹ khi tải trang."
+      }
+    ],
+    "breakpoints": [
+      { "name": "tablet", "value": "800px" },
+      { "name": "phone", "value": "550px" }
+    ]
+  },
+  "components": []
+}

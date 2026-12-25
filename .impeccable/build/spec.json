@@ -1,0 +1,653 @@
+{
+  "tool": "comp-spec",
+  "version": 1,
+  "createdAt": "2026-12-22T03:08:39.494Z",
+  "comp": ".impeccable/mocks/decision/assigned.png",
+  "warnings": [],
+  "uncoveredInkCells": [],
+  "compSize": {
+    "width": 1487,
+    "height": 1058
+  },
+  "aspect": 1.4055,
+  "orientation": "landscape",
+  "palette": [
+    {
+      "hex": "#0a3323",
+      "coverage": 0.5825
+    },
+    {
+      "hex": "#e7c3a2",
+      "coverage": 0.1775
+    },
+    {
+      "hex": "#ef6343",
+      "coverage": 0.1059
+    },
+    {
+      "hex": "#265537",
+      "coverage": 0.0768
+    },
+    {
+      "hex": "#764724",
+      "coverage": 0.0572
+    }
+  ],
+  "bands": [
+    {
+      "y": 0.0549,
+      "strength": 0.2351
+    },
+    {
+      "y": 0.1758,
+      "strength": 0.3472
+    },
+    {
+      "y": 0.2308,
+      "strength": 0.3862
+    },
+    {
+      "y": 0.2747,
+      "strength": 0.3227
+    },
+    {
+      "y": 0.4505,
+      "strength": 0.2411
+    },
+    {
+      "y": 0.4945,
+      "strength": 0.2528
+    },
+    {
+      "y": 0.5275,
+      "strength": 0.2515
+    },
+    {
+      "y": 0.5604,
+      "strength": 0.4307
+    },
+    {
+      "y": 0.5824,
+      "strength": 0.2339
+    },
+    {
+      "y": 0.6154,
+      "strength": 0.267
+    },
+    {
+      "y": 0.6484,
+      "strength": 0.2875
+    },
+    {
+      "y": 0.7253,
+      "strength": 0.2388
+    },
+    {
+      "y": 0.7912,
+      "strength": 0.289
+    },
+    {
+      "y": 0.8352,
+      "strength": 0.6076
+    },
+    {
+      "y": 0.8791,
+      "strength": 1
+    },
+    {
+      "y": 0.9341,
+      "strength": 0.2885
+    }
+  ],
+  "regions": [
+    {
+      "id": "hero-plate",
+      "kind": "plate",
+      "note": "giấy gói hoa mở chéo, hộp quà và bàn trà, không chữ",
+      "grid": "A0:J7",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 0.8
+      },
+      "px": {
+        "x": 0,
+        "y": 0,
+        "w": 1487,
+        "h": 846
+      },
+      "aspect": 1.7577,
+      "palette": [
+        {
+          "hex": "#0a3222",
+          "coverage": 0.5847
+        },
+        {
+          "hex": "#ee6242",
+          "coverage": 0.1418
+        },
+        {
+          "hex": "#235437",
+          "coverage": 0.0943
+        },
+        {
+          "hex": "#ab744e",
+          "coverage": 0.0934
+        },
+        {
+          "hex": "#f2d6b8",
+          "coverage": 0.0858
+        }
+      ],
+      "detail": {
+        "energy": 38.3543
+      },
+      "medium": "raster",
+      "plate": "assets/plates/hero-plate.png",
+      "text": null
+    },
+    {
+      "id": "wordmark",
+      "kind": "text",
+      "note": "Lộc Xuân, serif màu cam",
+      "grid": "A0:B0",
+      "coverBox": {
+        "x": 0,
+        "y": 0,
+        "w": 0.2,
+        "h": 0.1
+      },
+      "box": {
+        "x": 0.0323,
+        "y": 0.0113,
+        "w": 0.1675,
+        "h": 0.0737
+      },
+      "px": {
+        "x": 48,
+        "y": 12,
+        "w": 249,
+        "h": 78
+      },
+      "aspect": 3.1923,
+      "palette": [
+        {
+          "hex": "#093221",
+          "coverage": 0.7672
+        },
+        {
+          "hex": "#f56741",
+          "coverage": 0.1581
+        },
+        {
+          "hex": "#f5cb79",
+          "coverage": 0.0356
+        },
+        {
+          "hex": "#453524",
+          "coverage": 0.0234
+        },
+        {
+          "hex": "#83452f",
+          "coverage": 0.0156
+        }
+      ],
+      "detail": {
+        "energy": 22.2708
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 8,
+          "capHeightPx": 47,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.5319,
+          "advTall": 1,
+          "advX": null,
+          "gap": 0.0426,
+          "xRatio": 0.5532,
+          "stemW": 0.1456,
+          "contrast": 1.4016,
+          "serif": 1.0805,
+          "densTall": 0.4167,
+          "densX": null,
+          "weight": 0.4167
+        },
+        "widthClass": "wide",
+        "weightClass": "regular",
+        "chosen": {
+          "family": "Amita",
+          "weight": 700,
+          "fontSizePx": 67,
+          "source": "catalog",
+          "estimatedSize": true,
+          "stamp": "0b04a5965bc5"
+        }
+      }
+    },
+    {
+      "id": "navigation",
+      "kind": "chrome",
+      "note": "ba liên kết điều hướng trên nền xanh",
+      "grid": "C0:F0",
+      "box": {
+        "x": 0.2,
+        "y": 0,
+        "w": 0.4,
+        "h": 0.1
+      },
+      "px": {
+        "x": 297,
+        "y": 0,
+        "w": 595,
+        "h": 106
+      },
+      "aspect": 5.6132,
+      "palette": [
+        {
+          "hex": "#083827",
+          "coverage": 0.9526
+        },
+        {
+          "hex": "#f3f3e6",
+          "coverage": 0.0206
+        },
+        {
+          "hex": "#28664e",
+          "coverage": 0.0177
+        },
+        {
+          "hex": "#aebaa0",
+          "coverage": 0.0053
+        },
+        {
+          "hex": "#08231f",
+          "coverage": 0.0039
+        }
+      ],
+      "detail": {
+        "energy": 16.8767
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      }
+    },
+    {
+      "id": "headline",
+      "kind": "text",
+      "note": "Gói một mùa sum vầy, serif màu cam, hai dòng",
+      "grid": "A1:E3",
+      "coverBox": {
+        "x": 0,
+        "y": 0.1,
+        "w": 0.5,
+        "h": 0.3
+      },
+      "box": {
+        "x": 0.0282,
+        "y": 0.1323,
+        "w": 0.4721,
+        "h": 0.2675
+      },
+      "px": {
+        "x": 42,
+        "y": 140,
+        "w": 702,
+        "h": 283
+      },
+      "aspect": 2.4806,
+      "palette": [
+        {
+          "hex": "#08301f",
+          "coverage": 0.7038
+        },
+        {
+          "hex": "#f56644",
+          "coverage": 0.253
+        },
+        {
+          "hex": "#683d23",
+          "coverage": 0.0224
+        },
+        {
+          "hex": "#c05d3b",
+          "coverage": 0.0132
+        },
+        {
+          "hex": "#417b61",
+          "coverage": 0.0076
+        }
+      ],
+      "detail": {
+        "energy": 27.2071
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      },
+      "type": {
+        "comp": null,
+        "measuredAt": "2026-12-22T03:08:51.252Z",
+        "note": "no separable lettering in the crop; size by the region box"
+      }
+    },
+    {
+      "id": "hero-copy",
+      "kind": "text",
+      "note": "mô tả concept mẫu màu ngà",
+      "grid": "A4:D4",
+      "box": {
+        "x": 0,
+        "y": 0.4,
+        "w": 0.4,
+        "h": 0.1
+      },
+      "px": {
+        "x": 0,
+        "y": 423,
+        "w": 595,
+        "h": 106
+      },
+      "aspect": 5.6132,
+      "palette": [
+        {
+          "hex": "#093625",
+          "coverage": 0.8078
+        },
+        {
+          "hex": "#e25233",
+          "coverage": 0.1113
+        },
+        {
+          "hex": "#673b1f",
+          "coverage": 0.033
+        },
+        {
+          "hex": "#f5f6eb",
+          "coverage": 0.0252
+        },
+        {
+          "hex": "#c6cdb6",
+          "coverage": 0.0227
+        }
+      ],
+      "detail": {
+        "energy": 35.3132
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 13,
+          "capHeightPx": 62.8,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.3822,
+          "advTall": null,
+          "advX": 0.3822,
+          "gap": 0.0159,
+          "xRatio": 0.6117,
+          "stemW": 0.0473,
+          "contrast": 1.1299,
+          "serif": null,
+          "densTall": null,
+          "densX": 0.347,
+          "weight": 0.347
+        },
+        "widthClass": "compressed",
+        "weightClass": "regular",
+        "chosen": {
+          "family": "Puppies Play",
+          "weight": 400,
+          "fontSizePx": 90,
+          "source": "catalog",
+          "estimatedSize": true,
+          "stamp": "f0b2bb3f2e03"
+        }
+      }
+    },
+    {
+      "id": "hero-action",
+      "kind": "control",
+      "note": "CTA vàng nhạt",
+      "grid": "A5:C5",
+      "coverBox": {
+        "x": 0,
+        "y": 0.5,
+        "w": 0.3,
+        "h": 0.1
+      },
+      "box": {
+        "x": 0.0282,
+        "y": 0.5,
+        "w": 0.2717,
+        "h": 0.1002
+      },
+      "px": {
+        "x": 42,
+        "y": 529,
+        "w": 404,
+        "h": 106
+      },
+      "aspect": 3.8113,
+      "palette": [
+        {
+          "hex": "#f7c979",
+          "coverage": 0.4373
+        },
+        {
+          "hex": "#0b3a29",
+          "coverage": 0.4288
+        },
+        {
+          "hex": "#62341a",
+          "coverage": 0.0772
+        },
+        {
+          "hex": "#c34325",
+          "coverage": 0.034
+        },
+        {
+          "hex": "#995e40",
+          "coverage": 0.0227
+        }
+      ],
+      "detail": {
+        "energy": 28.059
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      }
+    },
+    {
+      "id": "collection-title",
+      "kind": "text",
+      "note": "Bộ quà Lộc Xuân màu ngà",
+      "grid": "A8:D8",
+      "box": {
+        "x": 0,
+        "y": 0.8,
+        "w": 0.4,
+        "h": 0.1
+      },
+      "px": {
+        "x": 0,
+        "y": 846,
+        "w": 595,
+        "h": 106
+      },
+      "aspect": 5.6132,
+      "palette": [
+        {
+          "hex": "#0e3626",
+          "coverage": 0.7418
+        },
+        {
+          "hex": "#e0bd99",
+          "coverage": 0.1365
+        },
+        {
+          "hex": "#f3e6c5",
+          "coverage": 0.1056
+        },
+        {
+          "hex": "#acad8e",
+          "coverage": 0.0088
+        },
+        {
+          "hex": "#818971",
+          "coverage": 0.0073
+        }
+      ],
+      "detail": {
+        "energy": 42.498
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": null,
+        "measuredAt": "2026-12-22T03:09:18.651Z",
+        "note": "no separable lettering in the crop; size by the region box"
+      }
+    },
+    {
+      "id": "collection-copy",
+      "kind": "text",
+      "note": "mô tả bộ sưu tập màu ngà",
+      "grid": "E8:I8",
+      "box": {
+        "x": 0.4,
+        "y": 0.8,
+        "w": 0.5,
+        "h": 0.1
+      },
+      "px": {
+        "x": 595,
+        "y": 846,
+        "w": 744,
+        "h": 106
+      },
+      "aspect": 7.0189,
+      "palette": [
+        {
+          "hex": "#0a3626",
+          "coverage": 0.787
+        },
+        {
+          "hex": "#e2c1a3",
+          "coverage": 0.1573
+        },
+        {
+          "hex": "#f2efe5",
+          "coverage": 0.0213
+        },
+        {
+          "hex": "#09150c",
+          "coverage": 0.0186
+        },
+        {
+          "hex": "#93a08e",
+          "coverage": 0.0159
+        }
+      ],
+      "detail": {
+        "energy": 29.7953
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": null,
+        "measuredAt": "2026-12-22T03:09:18.751Z",
+        "note": "no separable lettering in the crop; size by the region box"
+      }
+    },
+    {
+      "id": "collection-images",
+      "kind": "image",
+      "note": "ảnh ba hộp quà minh họa",
+      "grid": "A9:J9",
+      "box": {
+        "x": 0,
+        "y": 0.9,
+        "w": 1,
+        "h": 0.1
+      },
+      "px": {
+        "x": 0,
+        "y": 952,
+        "w": 1487,
+        "h": 106
+      },
+      "aspect": 14.0283,
+      "palette": [
+        {
+          "hex": "#e3c19f",
+          "coverage": 0.6306
+        },
+        {
+          "hex": "#0a2f1f",
+          "coverage": 0.134
+        },
+        {
+          "hex": "#e3993a",
+          "coverage": 0.092
+        },
+        {
+          "hex": "#c33d31",
+          "coverage": 0.0742
+        },
+        {
+          "hex": "#26553c",
+          "coverage": 0.0692
+        }
+      ],
+      "detail": {
+        "energy": 41.6471
+      },
+      "medium": "raster",
+      "plate": "assets/plates/collection-images.png",
+      "text": null
+    }
+  ],
+  "compSha256": "2bcfb18066f1eff796dc8ed0292c9863f33e65dbe11a2514693cf22ef017a0b0",
+  "regionsSource": {
+    "path": ".impeccable/build/regions.json",
+    "sha256": "b4fb7fd05401a45db6c0cab071766061b1444ca96f8b32c620aa8052e34257c8"
+  }
+}
