@@ -179,7 +179,7 @@ function Story() {
             xuống rồi ngồi thêm một lát với nhau.
           </p>
           <Link className="text-link" href="/cau-chuyen">
-            Đọc câu chuyện Lộc Xuân <ArrowIcon diagonal />
+            Đọc câu chuyện Xuân Xuân <ArrowIcon diagonal />
           </Link>
         </div>
       </div>
@@ -245,7 +245,7 @@ function Closing() {
         <h2 id="closing-title">
           Về nhà, <em>mình mở quà nhé.</em>
         </h2>
-        <p>Xem lại ba mẫu quà Tết của Lộc Xuân.</p>
+        <p>Xem lại ba mẫu quà Tết của Xuân Xuân.</p>
         <Link className="primary-button" href="/thiep-xuan">
           Viết một lời chúc <ArrowIcon />
         </Link>

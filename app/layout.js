@@ -2,9 +2,9 @@ import "./globals.css";
 import "./site-pages.css";
 
 export const metadata = {
-  title: "Lộc Xuân — Tết có quà, nhà có chuyện",
+  title: "Xuân Xuân — Tết có quà, nhà có chuyện",
   description:
-    "Ba hộp quà Tết mẫu của Lộc Xuân với giấy hoa, dây son và tấm thiệp viết tay.",
+    "Ba hộp quà Tết mẫu của Xuân Xuân với giấy hoa, dây son và tấm thiệp viết tay.",
   robots: { index: false, follow: false },
 };
 

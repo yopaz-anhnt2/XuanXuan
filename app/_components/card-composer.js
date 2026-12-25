@@ -128,7 +128,7 @@ export default function CardComposer() {
           aria-label="Bản xem trước thiệp chúc xuân"
         >
           <div className="card-preview-top">
-            <span>Lộc Xuân</span>
+            <span>Xuân Xuân</span>
             <FlowerMark />
           </div>
           <div className="card-preview-message">

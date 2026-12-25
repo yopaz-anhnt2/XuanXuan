@@ -5,7 +5,7 @@
 ## Chuẩn bị
 
 - Chạy trên tài khoản và domain **test**, không dùng dự án đang phục vụ khách. Chuẩn bị token đầy đủ quyền, token Read only, token sai và token dùng để thử thu hồi. Tạo token trong Portal, lưu bí mật ở kho secret và kết nối Claude; không đặt token trong URL, prompt hay ảnh chụp bằng chứng.
-- Có một ZIP Next.js hợp lệ (có thể dùng `loc-xuan-landing-page.zip`), ZIP có lỗi cú pháp, ZIP import thư viện chưa khai báo, file giả ZIP và ZIP **nén thực tế** lớn hơn 50 MiB. Fixture cho cài đặt cần có `/private/report`, `/public`, trang đọc `E2E_FLAG` không nhạy cảm và không tự đặt robots. Có repo/branch GitHub hợp lệ, repo riêng tư và token GitHub chỉ có quyền đọc repo cần test.
+- Có một ZIP Next.js hợp lệ, ZIP có lỗi cú pháp, ZIP import thư viện chưa khai báo, file giả ZIP và ZIP **nén thực tế** lớn hơn 50 MiB. Fixture cho cài đặt cần có `/private/report`, `/public`, trang đọc `E2E_FLAG` không nhạy cảm và không tự đặt robots. Có repo/branch GitHub hợp lệ, repo riêng tư và token GitHub chỉ có quyền đọc repo cần test.
 - Các test cần `X-MCP-GitHub-Token` hoặc `X-MCP-Basic-Password` phải truyền header riêng một cách an toàn. Nếu Claude client không hỗ trợ header cho từng request, chạy phần này bằng MCP test harness và ghi **BLOCKED trên Claude**, không dán bí mật vào chat.
 - Chuẩn bị fixture cho quota đầy, subdomain bị dành riêng, build lỗi và build có `artifact_retained: false`. Nếu môi trường test chưa tạo được fixture, đánh dấu **BLOCKED**, không làm hỏng dự án thật để tạo lỗi.
 - Mỗi kịch bản lưu: thời điểm, token scope (không lưu token), `project_id`, `build_id`, `deployment_id` nếu có, kết quả tool, HTTP response và log liên quan. Một kịch bản **PASS** khi kết quả đúng và trạng thái dự án sau test đúng như kỳ vọng.

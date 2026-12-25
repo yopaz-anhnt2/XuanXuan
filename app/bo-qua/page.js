@@ -5,8 +5,8 @@ import { ArrowIcon, SubpageShell } from "@/app/_components/site-chrome";
 import { getCollections } from "@/lib/collections-store";
 
 export const metadata = {
-  title: "Bộ quà Tết | Lộc Xuân",
-  description: "Khám phá ba ý tưởng hộp quà Tết An Xuân, Lộc Xuân và Sum Vầy.",
+  title: "Bộ quà Tết | Xuân Xuân",
+  description: "Khám phá ba ý tưởng hộp quà Tết An Xuân, Xuân Xuân và Sum Vầy.",
 };
 
 export default async function GiftsPage() {
@@ -43,7 +43,7 @@ export default async function GiftsPage() {
       <section className="catalog-list" id="chon-bo-qua">
         <div className="container catalog-list-intro">
           <h2>Chọn theo khoảnh khắc gặp nhau.</h2>
-          <p>Thành phần trong mỗi hộp là gợi ý cho bản mẫu Lộc Xuân.</p>
+          <p>Thành phần trong mỗi hộp là gợi ý cho bản mẫu Xuân Xuân.</p>
         </div>
         {collections.map((collection, index) => (
           <article

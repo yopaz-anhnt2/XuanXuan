@@ -7,9 +7,9 @@ import {
 } from "@/app/_components/site-chrome";
 
 export const metadata = {
-  title: "Câu chuyện | Lộc Xuân",
+  title: "Câu chuyện | Xuân Xuân",
   description:
-    "Từ giấy hoa, dây buộc đến tấm thiệp viết tay: câu chuyện phía sau ý tưởng quà Tết Lộc Xuân.",
+    "Từ giấy hoa, dây buộc đến tấm thiệp viết tay: câu chuyện phía sau ý tưởng quà Tết Xuân Xuân.",
 };
 
 const chapters = [
@@ -39,7 +39,7 @@ export default function StoryPage() {
             Có những món quà <em>mở ra một cuộc trò chuyện.</em>
           </h1>
           <p>
-            Lộc Xuân là một ý tưởng quà Tết mẫu, bắt đầu từ khoảnh khắc đặt hộp
+            Xuân Xuân là một ý tưởng quà Tết mẫu, bắt đầu từ khoảnh khắc đặt hộp
             quà xuống bàn và ngồi lại với nhau.
           </p>
         </div>
@@ -90,7 +90,7 @@ export default function StoryPage() {
           <div className="story-page-close-photo">
             <Image
               src="/images/loc-xuan.webp"
-              alt="Hộp quà Lộc Xuân minh họa cùng hoa đào"
+              alt="Hộp quà Xuân Xuân minh họa cùng hoa đào"
               fill
               loading="lazy"
               sizes="(max-width: 800px) 100vw, 42vw"

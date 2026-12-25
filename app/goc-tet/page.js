@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ArrowIcon, SubpageShell } from "@/app/_components/site-chrome";
 
 export const metadata = {
-  title: "Góc Tết | Lộc Xuân",
+  title: "Góc Tết | Xuân Xuân",
   description:
     "Những gợi ý nhỏ để chậm lại bên bàn trà, tấm thiệp và cuộc gặp đầu năm.",
 };
@@ -21,7 +21,7 @@ const moments = [
     title: "Viết một câu chỉ người ấy hiểu",
     text: "Không cần tìm lời thật hoa mỹ. Hãy nhắc lại một điều vui trong năm cũ, rồi chúc người nhận một điều giản dị cho năm mới.",
     image: "/images/loc-xuan.webp",
-    alt: "Hộp quà Lộc Xuân minh họa cùng tấm thiệp",
+    alt: "Hộp quà Xuân Xuân minh họa cùng tấm thiệp",
   },
   {
     time: "Buổi chiều",
@@ -41,7 +41,7 @@ export default function TetCornerPage() {
             Một ngày Tết <em>đủ chậm để nhớ.</em>
           </h1>
           <p>
-            Góc nhỏ của Lộc Xuân dành cho những cách trao quà, viết thiệp và
+            Góc nhỏ của Xuân Xuân dành cho những cách trao quà, viết thiệp và
             ngồi lại. Đây là các gợi ý cho câu chuyện Tết của riêng bạn.
           </p>
           <a className="text-link" href="#mot-ngay-tet">

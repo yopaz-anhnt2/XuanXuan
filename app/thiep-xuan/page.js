@@ -3,7 +3,7 @@ import CardComposer from "@/app/_components/card-composer";
 import { ArrowIcon, SubpageShell } from "@/app/_components/site-chrome";
 
 export const metadata = {
-  title: "Thiệp Xuân | Lộc Xuân",
+  title: "Thiệp Xuân | Xuân Xuân",
   description:
     "Tự viết một tấm thiệp chúc xuân, xem trước và sao chép lời chúc để gửi cho người thân.",
 };

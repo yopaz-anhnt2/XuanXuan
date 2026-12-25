@@ -51,8 +51,8 @@ const navigation = [
 export function SiteHeader({ active }) {
   return (
     <header className="site-header container">
-      <Link className="brand" href="/" aria-label="Lộc Xuân, về trang chủ">
-        <span>Lộc Xuân</span>
+      <Link className="brand" href="/" aria-label="Xuân Xuân, về trang chủ">
+        <span>Xuân Xuân</span>
         <FlowerMark />
       </Link>
       <nav className="desktop-nav" aria-label="Điều hướng chính">
@@ -102,7 +102,7 @@ export function SiteFooter() {
     <footer className="site-footer">
       <div className="container site-footer-inner">
         <Link className="brand" href="/">
-          Lộc Xuân <FlowerMark />
+          Xuân Xuân <FlowerMark />
         </Link>
         <p>Website mẫu · Hình ảnh và nội dung bộ quà minh họa</p>
         <nav className="footer-nav" aria-label="Điều hướng chân trang">

@@ -42,8 +42,8 @@ export async function generateMetadata({ params }) {
   const collection = collections.find((item) => item.id === slug);
   return {
     title: collection
-      ? `${collection.name} | Bộ quà Lộc Xuân`
-      : "Bộ quà | Lộc Xuân",
+      ? `${collection.name} | Bộ quà Xuân Xuân`
+      : "Bộ quà | Xuân Xuân",
     description: collection?.description,
   };
 }

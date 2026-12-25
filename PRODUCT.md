@@ -16,13 +16,13 @@ Người xem mẫu giao diện landing page cho một chiến dịch quà Tết.
 
 ## Product Purpose
 
-Giới thiệu ý tưởng bộ quà Tết mẫu mang tên Lộc Xuân qua website nhiều trang có thể xem trên máy tính và điện thoại. Người xem có thể khám phá từng hộp quà, đọc câu chuyện Tết và tự viết một lời chúc trên thiệp mẫu.
+Giới thiệu ý tưởng bộ quà Tết mẫu mang tên Xuân Xuân qua website nhiều trang có thể xem trên máy tính và điện thoại. Người xem có thể khám phá từng hộp quà, đọc câu chuyện Tết và tự viết một lời chúc trên thiệp mẫu.
 
 ## Capabilities and Constraints
 
 - Đây là bản demo giao diện, chưa có kênh liên hệ hoặc chức năng đặt hàng.
 - Trang viết thiệp hoạt động trên trình duyệt; lời chúc không được lưu trên máy chủ.
-- Tên thương hiệu “Lộc Xuân” và nội dung bộ quà là dữ liệu mẫu, do người dùng cho phép sử dụng.
+- Tên thương hiệu “Xuân Xuân” và nội dung bộ quà là dữ liệu mẫu, do người dùng cho phép sử dụng.
 - Không công bố giá, ưu đãi, đánh giá khách hàng, số liệu bán hàng hoặc cam kết giao hàng khi chưa có dữ liệu thật.
 
 ## Evidence on Hand

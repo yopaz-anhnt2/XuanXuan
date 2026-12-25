@@ -1,5 +1,5 @@
 ---
-name: Lộc Xuân
+name: Xuân Xuân
 description: Landing page concept quà Tết với lớp giấy gói mở ra.
 colors:
   evergreen: "#0c3427"
@@ -33,7 +33,7 @@ components:
     padding: "15px 25px"
 ---
 
-# Design System: Lộc Xuân
+# Design System: Xuân Xuân
 
 ## Overview
 

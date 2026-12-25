@@ -1,6 +1,6 @@
-# Lộc Xuân — Website Tết nhiều trang
+# Xuân Xuân — Website Tết nhiều trang
 
-Website concept cho bộ quà Tết **Lộc Xuân**, dựng bằng Next.js App Router và JavaScript. Nội dung, hộp quà và ảnh là minh họa; trang chưa có chức năng đặt hàng hay liên hệ.
+Website concept cho bộ quà Tết **Xuân Xuân**, dựng bằng Next.js App Router và JavaScript. Nội dung, hộp quà và ảnh là minh họa; trang chưa có chức năng đặt hàng hay liên hệ.
 
 ## Chạy dự án
 
@@ -15,7 +15,7 @@ Mở `http://localhost:3000`.
 
 ## Các trang
 
-- `/`: Giới thiệu Lộc Xuân và ba bộ quà mẫu.
+- `/`: Giới thiệu Xuân Xuân và ba bộ quà mẫu.
 - `/bo-qua`: Khám phá các bộ quà; `/bo-qua/an-xuan`, `/bo-qua/loc-xuan`, `/bo-qua/sum-vay` là trang chi tiết.
 - `/cau-chuyen`: Câu chuyện về giấy gói, tấm thiệp và cuộc gặp đầu năm.
 - `/goc-tet`: Những gợi ý nhỏ cho một ngày Tết chậm.
@@ -46,7 +46,7 @@ app/
   page.js         Các phần của landing page
   _components/    Điều hướng chung và trang viết thiệp
   bo-qua/         Danh sách và chi tiết bộ quà
-  cau-chuyen/     Câu chuyện Lộc Xuân
+  cau-chuyen/     Câu chuyện Xuân Xuân
   goc-tet/        Gợi ý Tết
   thiep-xuan/     Thiệp chúc xuân tương tác
   admin/          Đăng nhập và sửa nội dung bộ quà

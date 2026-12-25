@@ -6,7 +6,7 @@ import { login, logout, saveCollection } from "./actions";
 import styles from "./page.module.css";
 
 export const metadata = {
-  title: "Quản trị | Lộc Xuân",
+  title: "Quản trị | Xuân Xuân",
   robots: { index: false, follow: false },
 };
 
@@ -29,7 +29,7 @@ export default async function AdminPage({ searchParams }) {
       <div className={styles.shell}>
         <header className={styles.header}>
           <div>
-            <p className={styles.eyebrow}>Lộc Xuân · Quản trị</p>
+            <p className={styles.eyebrow}>Xuân Xuân · Quản trị</p>
             <h1>Nội dung bộ quà</h1>
             <p className={styles.intro}>
               Chỉnh sửa thông tin hiển thị trên trang chủ. Ảnh minh họa được giữ
